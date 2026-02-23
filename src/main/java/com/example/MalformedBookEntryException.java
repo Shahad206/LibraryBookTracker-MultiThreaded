@@ -1,0 +1,7 @@
+package com.example;
+
+public class MalformedBookEntryException extends BookCatalogException {
+    public MalformedBookEntryException(String message) {
+        super(message);
+    }
+}
