@@ -1,4 +1,8 @@
-Effective Java:Joshua Bloch:9780134685991:4
-Clean Code:Robert Martin:9780132350884:3
-Java Concurrency in Practice:Brian Goetz:9780321349606:2
-NewBook:Author:9999999999999:5
+Effective Java:Joshua Bloch:9780134685991:BORROW
+Clean Code:Robert Martin:9780132350884:RETURN
+Java Concurrency in Practice:Brian Goetz:9780321349606:BORROW
+NewBook:Author:9999999999999:RETURN
+Effective Java:Joshua Bloch:9780134685991:BORROW
+Clean Code:Robert Martin:9780132350884:BORROW
+Java Concurrency in Practice:Brian Goetz:9780321349606:RETURN
+NewBook:Author:9999999999999:BORROW
